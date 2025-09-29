@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableDelayedExpansion
-call set Desk=\\0002sibvdi-fs01.rosneft.ru\VDI-Desktop\%username%\Desktop
+call set Desk=%USERPROFILE%
 cls
 echo "Script otdela ocenki"
 call set /p project="Imya projecta: "
@@ -107,4 +107,5 @@ cls
 echo Poka, poka
 timeout 5 > NUL
 exit /b
+
 
