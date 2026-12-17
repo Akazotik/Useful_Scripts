@@ -35,7 +35,7 @@ echo File suschestvuet
 timeout 5 > NUL
 FOR /F "usebackq eol=$ tokens=* delims=" %%I in ("%Desk%\AD_Groups.txt") do (
 dsquery group -samid "%%I"
-dsquery group -samid "%%I" | dsget group -members
+dsquery group -samid "%%I" -uco | dsget group -uci -members 
 ) >> %Desk%\%project%\%project%_AD_result.txt
 if EXIST %Desk%\%project%\%project%_AD_samid.txt (
 del %Desk%\%project%\%project%_AD_samid.txt)
